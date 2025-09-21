@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="View.Cadastros.Produtos">
+  <grid id="27dc6" binding="painelPrincipalP" layout-manager="GridLayoutManager" row-count="3" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="889" height="400"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <grid id="18ceb" binding="painelTopo" layout-manager="GridLayoutManager" row-count="4" column-count="3" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="30" left="0" bottom="10" right="0"/>
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-394241"/>
+        </properties>
+        <border type="line" title="Cadastro Produtos" title-justification="2">
+          <font name="AIGDT" size="22" style="1"/>
+          <color color="-12490271"/>
+        </border>
+        <children>
+          <component id="7bb61" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="18"/>
+              <text value="Nome Produto"/>
+            </properties>
+          </component>
+          <component id="15dd4" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="18"/>
+              <text value="Preço Venda"/>
+            </properties>
+          </component>
+          <component id="be6f9" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="2" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="18"/>
+              <text value="Quantidade"/>
+            </properties>
+          </component>
+          <component id="d0c3" class="javax.swing.JTextField" binding="jtextNomeProd">
+            <constraints>
+              <grid row="1" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                <preferred-size width="150" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="14"/>
+            </properties>
+          </component>
+          <component id="82145" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="18"/>
+              <text value="Preço Compra"/>
+            </properties>
+          </component>
+          <component id="a3cd2" class="javax.swing.JTextField" binding="jtextPrecoCompra">
+            <constraints>
+              <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="150" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="14"/>
+            </properties>
+          </component>
+          <component id="f8605" class="javax.swing.JTextField" binding="jtextPrecoVenda">
+            <constraints>
+              <grid row="3" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="150" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="14"/>
+            </properties>
+          </component>
+          <component id="e7f2e" class="javax.swing.JTextField" binding="jtextQtde">
+            <constraints>
+              <grid row="3" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="150" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="14"/>
+            </properties>
+          </component>
+          <component id="867d8" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="18"/>
+              <text value="ID"/>
+            </properties>
+          </component>
+          <component id="ea7f4" class="javax.swing.JTextField" binding="jtextIdProd">
+            <constraints>
+              <grid row="1" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="150" height="-1"/>
+              </grid>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="14"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <grid id="96f09" binding="painelInf" layout-manager="GridLayoutManager" row-count="1" column-count="5" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="0" left="0" bottom="0" right="0"/>
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-394241"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <component id="66bc4" class="javax.swing.JButton" binding="editarButton" default-binding="true">
+            <constraints>
+              <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="18"/>
+              <icon value="Images/edit_35x35.png"/>
+              <text value="Editar"/>
+            </properties>
+          </component>
+          <component id="a7baa" class="javax.swing.JButton" binding="salvarButton" default-binding="true">
+            <constraints>
+              <grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="18"/>
+              <icon value="Images/salvar_35x35.png"/>
+              <text value="Salvar"/>
+            </properties>
+          </component>
+          <component id="f7ec9" class="javax.swing.JButton" binding="novoButton" default-binding="true">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="18"/>
+              <icon value="Images/novo_35x35.png"/>
+              <text value="Novo"/>
+            </properties>
+          </component>
+          <component id="7c49" class="javax.swing.JButton" binding="sairButton" default-binding="true">
+            <constraints>
+              <grid row="0" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="18"/>
+              <icon value="Images/sair_35x35.png"/>
+              <text value="Sair"/>
+            </properties>
+          </component>
+          <component id="ebc36" class="javax.swing.JButton" binding="deletarButton" default-binding="true">
+            <constraints>
+              <grid row="0" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="AIGDT" size="18"/>
+              <icon value="Images/delete_35x35.png"/>
+              <text value="Deletar"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+      <grid id="6a5eb" binding="painelTabela" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+        <margin top="0" left="0" bottom="0" right="0"/>
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <scrollpane id="31bc7">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <background color="-394241"/>
+            </properties>
+            <border type="none"/>
+            <children>
+              <component id="e3f9f" class="javax.swing.JTable" binding="tabelaProdutos">
+                <constraints/>
+                <properties>
+                  <background color="-394241"/>
+                  <font name="AIGDT"/>
+                </properties>
+              </component>
+            </children>
+          </scrollpane>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
